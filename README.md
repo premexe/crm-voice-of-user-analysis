@@ -2,7 +2,7 @@
 
 Independent study of 56 public Play Store reviews.
 
-![Dashboard](dashboard.png)
+![Dashboard](CRM_Voice_of_User.png)
 
 ## Findings
 - 18 of 56 reviews were complaints (32%)
